@@ -11028,7 +11028,11 @@
         "filename": "2027_02.jpg",
         "year": "2027",
         "month": "02",
-        "skater": "pedro barros"
+        "skater": "pedro barros",
+        "trick": "pivot",
+        "location": "Florian\u00f3polis, Brazil",
+        "photographer": "burnett",
+        "filmer": "rye beres & marcos feijo"
       }
     }
   ]

@@ -119,10 +119,13 @@ def metadata_blurb(filename: str, data: dict) -> str:
         place = " · ".join(part for part in (spot, loc) if part)
         if place:
             bits.append(f"📍 {place}")
+        filmer = (meta.get("filmer") or "").strip()
         if photographer:
             bits.append(f"📷 {photographer}")
+        if filmer:
+            bits.append(f"🎥 {filmer}")
         if bits:
-            return " · ".join(bits[:5])
+            return " · ".join(bits[:6])
     return ""
 
 

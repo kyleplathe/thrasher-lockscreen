@@ -41,8 +41,8 @@ The complete collection of 566 covers was built by scraping:
 - Tap your Thrasher shortcut
 - Lock screen changes instantly
 
-### Option 2: Automatic Daily Automation - **RECOMMENDED** ⚠️ **REQUIRES CUSTOM SETUP**
-**Important:** You cannot use the shortcut's built-in automation for lock screen changes due to Apple's security policy. You must manually build the automation logic below.
+### Option 2: Automatic Daily Automation - **RECOMMENDED**
+The shortcut now works directly inside an automation, so you can have it update your lock screen on a schedule without building a second automation or recreating the logic by hand.
 
 **Set up daily automation (e.g., 9 AM):**
 
@@ -52,16 +52,11 @@ The complete collection of 566 covers was built by scraping:
 4. Choose **"Time of Day"**
 5. Set to **9:00 AM** and **Daily**
 6. Tap **Next**
-7. Tap **Add Action**
-8. **Get Contents of URL**: Add `https://raw.githubusercontent.com/kyleplathe/thrasher-lockscreen/main/shortcuts_text_overlay_covers.json`
-9. **Get Random Item from List**
-10. **Get Value** (to extract the URL from the random item)
-11. **Get Contents of URL** (to download the image)
-12. **Set Wallpaper** (set to Lock Screen)
-13. Tap **Next**
-14. Turn **OFF** "Ask Before Running" (crucial for automation!)
-15. Tap **Done**
-16. Your lock screen will now change automatically every morning!
+7. Tap **Add Action**, search for **Run Shortcut**, and select your Thrasher shortcut
+8. Tap **Next**
+9. Turn **OFF** "Ask Before Running" (crucial for automation!)
+10. Tap **Done**
+11. Your lock screen will now change automatically every morning!
 
 ## 🎨 What You Get
 

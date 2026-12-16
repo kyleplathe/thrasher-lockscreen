@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "description": "Thrasher Magazine covers with text overlays for iOS Shortcuts",
-  "total_images": 565,
+  "total_images": 566,
   "images": [
     {
       "filename": "2010_12.jpg",
@@ -11019,6 +11019,16 @@
         "skater": "chloe covell",
         "location": "Wallenberg",
         "trick": "kickflip"
+      }
+    },
+    {
+      "filename": "2027_02.jpg",
+      "url": "https://raw.githubusercontent.com/kyleplathe/thrasher-lockscreen/main/images/optimized_final_with_text/2027_02.jpg",
+      "metadata": {
+        "filename": "2027_02.jpg",
+        "year": "2027",
+        "month": "02",
+        "skater": "pedro barros"
       }
     }
   ]
